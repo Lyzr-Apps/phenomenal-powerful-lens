@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Lyra App',
-  description: 'Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui',
+  title: 'Letters to Milena - Daily Quotes',
+  description: 'Discover daily passages from Franz Kafka\'s Letters to Milena',
 }
 
 export default function RootLayout({
